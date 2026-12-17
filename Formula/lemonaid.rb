@@ -1,18 +1,18 @@
 class Lemonaid < Formula
   desc "Capability-scoped local agent bridge for Lemonaid"
   homepage "https://github.com/raine/lemonaid-agent-bridge"
-  version "0.1.6"
+  version "0.1.7"
 
   on_macos do
     depends_on arch: :arm64
 
-    url "https://github.com/raine/lemonaid-agent-bridge/releases/download/v0.1.6/lemonaid-darwin-arm64.tar.gz"
-    sha256 "156e3d51672be385cd7a960320aba8c29cc1d5abd32c4a58bc9566124e506ed0"
+    url "https://github.com/raine/lemonaid-agent-bridge/releases/download/v0.1.7/lemonaid-darwin-arm64.tar.gz"
+    sha256 "24ce9899ff42beebe908e3d8a2a1806810b6c93f2c94e0f0337a37bb2e098420"
   end
 
   on_linux do
-    url "https://github.com/raine/lemonaid-agent-bridge/releases/download/v0.1.6/lemonaid-linux-amd64.tar.gz"
-    sha256 "3296e6bb375620492f2f0d2d904f0a7358e311933ec234fe32448f045af5d4ed"
+    url "https://github.com/raine/lemonaid-agent-bridge/releases/download/v0.1.7/lemonaid-linux-amd64.tar.gz"
+    sha256 "554e46eec3126b340ff52bccfced8f66a9e26c9d7d0134555e9dd4631fd1415d"
   end
 
   def install
